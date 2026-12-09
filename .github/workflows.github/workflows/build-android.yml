@@ -22,7 +22,7 @@ jobs:
         with:
           path: .
           target: Android64
-          sdk: given
+          sdk: lastest
 
       - name: Upload Mod
         uses: actions/upload-artifact@v4
