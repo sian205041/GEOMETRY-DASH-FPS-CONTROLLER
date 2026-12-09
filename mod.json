@@ -1,0 +1,28 @@
+{
+  "geode": "v5.11.2",
+  "gd": {
+    "android": "2.2081"
+  },
+  "id": "custom.fps-controller",
+  "name": "FPS Controller",
+  "version": "v1.0.0",
+  "developer": "Custom",
+  "description": "Adds a configurable 15-240 FPS target setting for Geometry Dash 2.2081 Android.",
+  "tags": [
+    "utility",
+    "customization"
+  ],
+  "settings": {
+    "target-fps": {
+      "name": "Target FPS",
+      "description": "Requested frame interval. Actual display FPS depends on Android and the device display.",
+      "type": "int",
+      "default": 60,
+      "min": 15,
+      "max": 240,
+      "control": {
+        "slider": true
+      }
+    }
+  }
+}
