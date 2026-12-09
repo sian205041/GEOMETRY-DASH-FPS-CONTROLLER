@@ -1,0 +1,28 @@
+{
+  "geode": "v5.11.2",
+  "gd": {
+    "android": "2.2081"
+  },
+  "id": "custom.fps-controller",
+  "name": "FPS Controller",
+  "version": "v2.1.0",
+  "developer": "Custom",
+  "description": "In-game FPS controls on the main menu and pause screen. Choose a target from 15 to 240 FPS; actual presentation depends on the device and Android.",
+  "tags": [
+    "utility",
+    "customization"
+  ],
+  "settings": {
+    "target-fps": {
+      "name": "Target FPS",
+      "description": "Requested game animation rate. This is not a guarantee of actual display FPS.",
+      "type": "int",
+      "default": 60,
+      "min": 15,
+      "max": 240,
+      "control": {
+        "slider": true
+      }
+    }
+  }
+}
